@@ -104,6 +104,21 @@ box-sizing: border-box;
 }
   @media ( max-width: 740px)
     {
+        .header_container
+{
+    text-align: center;
+
+}
+        .barb 
+{
+    font-size: 30px;
+    color: black;
+}
+.barb1 
+{
+    font-size: 90px;
+    color: black;
+}
 .header_container
 {
     display: block;
@@ -235,5 +250,54 @@ padding-bottom: 30px;
 {
     color: white;
     text-decoration: underline;
+}
+.www 
+{
+    text-align: end;
+}
+.superprice
+{
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+ margin-bottom: 10px;
+ 
+
+}
+.man
+{
+  min-width: 180px;
+  font-size: 20px;
+}
+.dot 
+{
+   flex: 1;
+   text-align: center;
+   margin: 0px 5px;
+   margin-bottom: 10px;
+
+}
+.cost {
+white-space: nowrap;
+margin-left: 0;
+font-weight: bold;
+text-decoration: underline;
+}
+.pole 
+{
+    width: 50px;
+}
+.newpoleg
+{
+    text-align: center;
+}
+.adres 
+{
+    text-align: center;
+}
+.adress 
+{
+    text-decoration: underline;
+    font-weight: bold;
 }
     }
